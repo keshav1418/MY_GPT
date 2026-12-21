@@ -1,0 +1,1720 @@
+{
+  "users": [
+    {
+      "id": "usr_920649cb2e852239",
+      "email": "guest.google@mygpt.local",
+      "name": "Ananya Rao",
+      "initials": "AR",
+      "avatar_color": "#334155",
+      "avatar_url": "/src/assets/images/avatar_workspace_user_1797834232244.jpg",
+      "plan_id": "normal",
+      "auth_provider": "google",
+      "password_hash": "a0f1620f641abecec37d96e20e6815da:d549fd341a46d85650b07926bdf60757ba4c7ff3a6e01a551b9fb370e49ef98ad090a72f84812644e35be2e26d9b0f9e7c8d20d2d943842903c7581a59361f78",
+      "created_at": "2026-12-21T06:30:23.566Z"
+    },
+    {
+      "id": "usr_c6288caa90cb48e4",
+      "email": "keshav.manchikanti@gmail.com",
+      "name": "Keshav Manchikanti",
+      "initials": "KM",
+      "avatar_color": "#0f172a",
+      "avatar_url": "/src/assets/images/avatar_workspace_user_1797834232244.jpg",
+      "plan_id": "normal",
+      "auth_provider": "google",
+      "password_hash": "0bffe842e0ae679091f362f343a9a983:71d1ec25aabb7c32300399a01bb2f901977be71bdefe0cdf0520d9b723487f79a4b9e35c94bfd22568bd67a17ed6a125819f8ad331ea27696fd4e55ec8698c4b",
+      "created_at": "2026-12-21T06:44:21.854Z"
+    },
+    {
+      "id": "usr_a18f0482c5e58ef4",
+      "email": "keshavmanchikanti@gmail.com",
+      "name": "Keshav Manchikanti",
+      "initials": "KM",
+      "avatar_color": "#155e75",
+      "avatar_url": "/src/assets/images/avatar_workspace_user_1797834232244.jpg",
+      "plan_id": "normal",
+      "auth_provider": "google",
+      "password_hash": "c7f3752677049d08a3968dd844ec9934:3c294d5e00fa970128e24a7499e721ea3fec071d7e06eb9715d83bd8e4ecfb2db984c140cd098d2dcb67e1bf96a4802137c37c241644924262379a42f2367429",
+      "created_at": "2026-12-21T07:05:15.226Z"
+    }
+  ],
+  "tokens": [
+    {
+      "token_hash": "b67595267a7dda0f09aa61bf3fb554cfa639c405dc9206d8ddd1ccc43c07cedb",
+      "user_id": "usr_920649cb2e852239",
+      "created_at": "2026-12-21T06:30:23.567Z",
+      "expires_at": "2027-01-20T06:30:23.567Z"
+    },
+    {
+      "token_hash": "1ae710f28bd09b979ce3f4abe7dcb233e1cc4145118325e0e4c1f63d3dce7564",
+      "user_id": "usr_920649cb2e852239",
+      "created_at": "2026-12-21T06:37:36.698Z",
+      "expires_at": "2027-01-20T06:37:36.698Z"
+    },
+    {
+      "token_hash": "ab64a543fe71730f8bf01f290ea7f1eec46022997478715eba7a6520ab74dec1",
+      "user_id": "usr_920649cb2e852239",
+      "created_at": "2026-12-21T06:42:23.337Z",
+      "expires_at": "2027-01-20T06:42:23.337Z"
+    },
+    {
+      "token_hash": "a7f268938ec98acd0adf8ca0907ec1e4dacab9407319d84ab86c43d06d2d9529",
+      "user_id": "usr_c6288caa90cb48e4",
+      "created_at": "2026-12-21T06:44:21.855Z",
+      "expires_at": "2027-01-20T06:44:21.855Z"
+    },
+    {
+      "token_hash": "9c78a6bde8c4149bfc7cfecf6afa1cf399c6e3dc95eec913e98e02d4e2916775",
+      "user_id": "usr_a18f0482c5e58ef4",
+      "created_at": "2026-12-21T07:05:15.227Z",
+      "expires_at": "2027-01-20T07:05:15.227Z"
+    }
+  ],
+  "personalizations": [
+    {
+      "user_id": "usr_920649cb2e852239",
+      "custom_instructions": "Prefer clear, concise structure with actionable next steps and clean code examples.",
+      "memory_enabled": true,
+      "tone": "balanced",
+      "updated_at": "2026-12-21T06:32:18.465Z"
+    },
+    {
+      "user_id": "usr_c6288caa90cb48e4",
+      "custom_instructions": "Prefer clear, concise structure with actionable next steps and clean code examples.",
+      "memory_enabled": true,
+      "tone": "balanced",
+      "updated_at": "2026-12-21T06:44:21.854Z"
+    },
+    {
+      "user_id": "usr_a18f0482c5e58ef4",
+      "custom_instructions": "Prefer clear, concise structure with actionable next steps and clean code examples.",
+      "memory_enabled": true,
+      "tone": "balanced",
+      "updated_at": "2026-12-21T07:05:15.226Z"
+    }
+  ],
+  "settings": [
+    {
+      "user_id": "usr_920649cb2e852239",
+      "theme": "light",
+      "language": "English (US)",
+      "voice": "Neutral Studio",
+      "updated_at": "2026-12-21T06:38:30.650Z"
+    },
+    {
+      "user_id": "usr_c6288caa90cb48e4",
+      "theme": "light",
+      "language": "English (US)",
+      "voice": "Neutral Studio",
+      "updated_at": "2026-12-21T06:44:21.854Z"
+    },
+    {
+      "user_id": "usr_a18f0482c5e58ef4",
+      "theme": "dark",
+      "language": "English (US)",
+      "voice": "Sol",
+      "updated_at": "2026-12-21T07:16:57.359Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_3f22029d52cbd80b",
+      "user_id": "usr_920649cb2e852239",
+      "name": "Backend API Architecture",
+      "description": "REST endpoints, auth token rotation, and multi-provider LLM routing.",
+      "instructions": "Focus on clean Express/TypeScript patterns, strict input validation, and clear error responses.",
+      "created_at": "2026-12-18T06:30:23.566Z",
+      "updated_at": "2026-12-21T00:30:23.566Z"
+    },
+    {
+      "id": "proj_54c8c78578148125",
+      "user_id": "usr_920649cb2e852239",
+      "name": "Product Design System",
+      "description": "Minimal workspace layouts, typography hierarchy, and component specs.",
+      "instructions": "Keep UI copy crisp, avoid unnecessary visual clutter, and prioritize accessibility.",
+      "created_at": "2026-12-16T06:30:23.566Z",
+      "updated_at": "2026-12-20T16:30:23.566Z"
+    },
+    {
+      "id": "proj_804735c78c998a0a",
+      "user_id": "usr_c6288caa90cb48e4",
+      "name": "Backend API Architecture",
+      "description": "REST endpoints, auth token rotation, and multi-provider LLM routing.",
+      "instructions": "Focus on clean Express/TypeScript patterns, strict input validation, and clear error responses.",
+      "created_at": "2026-12-18T06:44:21.854Z",
+      "updated_at": "2026-12-21T00:44:21.854Z"
+    },
+    {
+      "id": "proj_4f01f8447adb75eb",
+      "user_id": "usr_c6288caa90cb48e4",
+      "name": "Product Design System",
+      "description": "Minimal workspace layouts, typography hierarchy, and component specs.",
+      "instructions": "Keep UI copy crisp, avoid unnecessary visual clutter, and prioritize accessibility.",
+      "created_at": "2026-12-16T06:44:21.854Z",
+      "updated_at": "2026-12-20T16:44:21.854Z"
+    },
+    {
+      "id": "proj_89fcd3d46f2feb73",
+      "user_id": "usr_a18f0482c5e58ef4",
+      "name": "Backend API Architecture",
+      "description": "REST endpoints, auth token rotation, and multi-provider LLM routing.",
+      "instructions": "Focus on clean Express/TypeScript patterns, strict input validation, and clear error responses.",
+      "created_at": "2026-12-18T07:05:15.226Z",
+      "updated_at": "2026-12-21T01:05:15.226Z"
+    },
+    {
+      "id": "proj_61740be0d8134578",
+      "user_id": "usr_a18f0482c5e58ef4",
+      "name": "Product Design System",
+      "description": "Minimal workspace layouts, typography hierarchy, and component specs.",
+      "instructions": "Keep UI copy crisp, avoid unnecessary visual clutter, and prioritize accessibility.",
+      "created_at": "2026-12-16T07:05:15.226Z",
+      "updated_at": "2026-12-20T17:05:15.226Z"
+    }
+  ],
+  "chats": [
+    {
+      "id": "chat_4c6c42665ded9db2",
+      "user_id": "usr_a18f0482c5e58ef4",
+      "project_id": null,
+      "title": "Visualize a glowing futuristic neon skyline over calm wa",
+      "pinned": false,
+      "mode": "standard",
+      "messages": [
+        {
+          "id": "msg_97560edcbd626536",
+          "chat_id": "chat_4c6c42665ded9db2",
+          "role": "user",
+          "content": "Visualize a glowing futuristic neon skyline over calm water.",
+          "mode": "create-image",
+          "tools": [
+            {
+              "id": "create-image",
+              "title": "Create image",
+              "pillLabel": "Create image",
+              "icon": "bi-palette",
+              "accent": "sky"
+            }
+          ],
+          "project": null,
+          "created_at": "2026-12-21T07:17:48.583Z"
+        },
+        {
+          "id": "msg_84973a028dc92996",
+          "chat_id": "chat_4c6c42665ded9db2",
+          "role": "assistant",
+          "content": "Created concept illustration **Neon Skyline**.\n\nA glowing futuristic neon skyline reflecting over calm water.",
+          "mode": "create-image",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "concept_graphic": {
+            "title": "Neon Skyline",
+            "caption": "A glowing futuristic neon skyline reflecting over calm water.",
+            "background": "#0b0f19",
+            "accent": "#00f0ff",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 0,
+                "y": 240,
+                "width": 640,
+                "height": 120,
+                "cx": 0,
+                "cy": 0,
+                "r": 0,
+                "ry": 0,
+                "x1": 0,
+                "y1": 0,
+                "x2": 0,
+                "y2": 0
+              },
+              {
+                "kind": "rect",
+                "fill": "#131b2e",
+                "x": 80,
+                "y": 100,
+                "width": 60,
+                "height": 140
+              },
+              {
+                "kind": "rect",
+                "fill": "#ff007f",
+                "stroke": "#ff007f",
+                "strokeWidth": 2,
+                "x": 95,
+                "y": 110,
+                "width": 30,
+                "height": 120,
+                "rx": 4
+              },
+              {
+                "kind": "rect",
+                "fill": "#0f172a",
+                "x": 160,
+                "y": 70,
+                "width": 80,
+                "height": 170
+              },
+              {
+                "kind": "line",
+                "stroke": "#00f0ff",
+                "strokeWidth": 2,
+                "x1": 200,
+                "y1": 70,
+                "x2": 200,
+                "y2": 240
+              },
+              {
+                "kind": "rect",
+                "fill": "#1e293b",
+                "x": 260,
+                "y": 40,
+                "width": 100,
+                "height": 200
+              },
+              {
+                "kind": "circle",
+                "fill": "#00f0ff",
+                "opacity": 0.8,
+                "cx": 310,
+                "cy": 90,
+                "r": 18
+              },
+              {
+                "kind": "rect",
+                "fill": "#131b2e",
+                "x": 380,
+                "y": 120,
+                "width": 70,
+                "height": 120
+              },
+              {
+                "kind": "rect",
+                "fill": "#a855f7",
+                "stroke": "#a855f7",
+                "strokeWidth": 2,
+                "x": 400,
+                "y": 140,
+                "width": 30,
+                "height": 80
+              },
+              {
+                "kind": "rect",
+                "fill": "#0f172a",
+                "x": 470,
+                "y": 90,
+                "width": 90,
+                "height": 150
+              },
+              {
+                "kind": "line",
+                "stroke": "#ff007f",
+                "strokeWidth": 2,
+                "x1": 515,
+                "y1": 90,
+                "x2": 515,
+                "y2": 240
+              },
+              {
+                "kind": "line",
+                "stroke": "#334155",
+                "strokeWidth": 2,
+                "x1": 0,
+                "y1": 240,
+                "x2": 640,
+                "y2": 240
+              },
+              {
+                "kind": "ellipse",
+                "fill": "#ff007f",
+                "opacity": 0.25,
+                "cx": 110,
+                "cy": 270,
+                "r": 25,
+                "ry": 6
+              },
+              {
+                "kind": "ellipse",
+                "fill": "#00f0ff",
+                "opacity": 0.25,
+                "cx": 200,
+                "cy": 290,
+                "r": 40,
+                "ry": 8
+              },
+              {
+                "kind": "ellipse",
+                "fill": "#00f0ff",
+                "opacity": 0.3,
+                "cx": 310,
+                "cy": 260,
+                "r": 30,
+                "ry": 6
+              },
+              {
+                "kind": "ellipse",
+                "fill": "#a855f7",
+                "opacity": 0.25,
+                "cx": 415,
+                "cy": 300,
+                "r": 35,
+                "ry": 7
+              },
+              {
+                "kind": "ellipse",
+                "fill": "#ff007f",
+                "opacity": 0.25,
+                "cx": 515,
+                "cy": 280,
+                "r": 30,
+                "ry": 6
+              },
+              {
+                "kind": "line",
+                "stroke": "#1e293b",
+                "strokeWidth": 1,
+                "x1": 0,
+                "y1": 270,
+                "x2": 640,
+                "y2": 270
+              },
+              {
+                "kind": "line",
+                "stroke": "#1e293b",
+                "strokeWidth": 1,
+                "x1": 0,
+                "y1": 310,
+                "x2": 640,
+                "y2": 310
+              }
+            ]
+          },
+          "created_at": "2026-12-21T07:17:53.679Z"
+        },
+        {
+          "id": "msg_965960d69ea32477",
+          "chat_id": "chat_4c6c42665ded9db2",
+          "role": "user",
+          "content": "Visualize a glowing futuristic neon skyline over calm water.",
+          "mode": "create-image",
+          "tools": [
+            {
+              "id": "create-image",
+              "title": "Create image",
+              "pillLabel": "Create image",
+              "icon": "bi-palette",
+              "accent": "sky"
+            }
+          ],
+          "project": null,
+          "created_at": "2026-12-21T07:17:59.460Z"
+        },
+        {
+          "id": "msg_8b24ae02ecde8e33",
+          "chat_id": "chat_4c6c42665ded9db2",
+          "role": "assistant",
+          "content": "Created concept illustration **Futuristic Neon Skyline**.\n\nA minimalist geometric representation of a glowing neon skyline reflected over calm water.",
+          "mode": "create-image",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "concept_graphic": {
+            "title": "Futuristic Neon Skyline",
+            "caption": "A minimalist geometric representation of a glowing neon skyline reflected over calm water.",
+            "background": "#070b19",
+            "accent": "#00f0ff",
+            "shapes": [
+              {
+                "kind": "rect",
+                "fill": "#070b19",
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 360
+              },
+              {
+                "kind": "rect",
+                "fill": "#111833",
+                "x": 40,
+                "y": 100,
+                "width": 60,
+                "height": 140,
+                "rx": 2
+              },
+              {
+                "kind": "rect",
+                "fill": "#ff007f",
+                "opacity": 0.8,
+                "x": 45,
+                "y": 105,
+                "width": 5,
+                "height": 130
+              },
+              {
+                "kind": "rect",
+                "fill": "#0f172a",
+                "x": 120,
+                "y": 60,
+                "width": 80,
+                "height": 180,
+                "rx": 2
+              },
+              {
+                "kind": "line",
+                "stroke": "#00f0ff",
+                "strokeWidth": 2,
+                "x1": 160,
+                "y1": 60,
+                "x2": 160,
+                "y2": 240
+              },
+              {
+                "kind": "polygon",
+                "fill": "#1a103c",
+                "points": "230,240 280,40 330,240"
+              },
+              {
+                "kind": "circle",
+                "fill": "#ffaa00",
+                "cx": 280,
+                "cy": 120,
+                "r": 15
+              },
+              {
+                "kind": "rect",
+                "fill": "#0e1629",
+                "x": 360,
+                "y": 90,
+                "width": 100,
+                "height": 150,
+                "rx": 2
+              },
+              {
+                "kind": "rect",
+                "fill": "#00f0ff",
+                "opacity": 0.3,
+                "x": 375,
+                "y": 110,
+                "width": 70,
+                "height": 4
+              },
+              {
+                "kind": "rect",
+                "fill": "#00f0ff",
+                "opacity": 0.3,
+                "x": 375,
+                "y": 130,
+                "width": 70,
+                "height": 4
+              },
+              {
+                "kind": "rect",
+                "fill": "#111833",
+                "x": 480,
+                "y": 130,
+                "width": 90,
+                "height": 110,
+                "rx": 2
+              },
+              {
+                "kind": "rect",
+                "fill": "#ff007f",
+                "opacity": 0.5,
+                "x": 520,
+                "y": 130,
+                "width": 10,
+                "height": 110
+              },
+              {
+                "kind": "rect",
+                "fill": "#05070f",
+                "x": 0,
+                "y": 240,
+                "width": 640,
+                "height": 120
+              },
+              {
+                "kind": "line",
+                "stroke": "#00f0ff",
+                "strokeWidth": 1.5,
+                "opacity": 0.7,
+                "x1": 0,
+                "y1": 240,
+                "x2": 640,
+                "y2": 240
+              },
+              {
+                "kind": "ellipse",
+                "fill": "#ff007f",
+                "opacity": 0.2,
+                "cx": 75,
+                "cy": 270,
+                "ry": 4,
+                "x2": 0,
+                "y2": 0,
+                "points": "0,0"
+              },
+              {
+                "kind": "ellipse",
+                "fill": "#00f0ff",
+                "opacity": 0.2,
+                "cx": 160,
+                "cy": 290,
+                "ry": 8,
+                "x2": 0,
+                "y2": 0,
+                "points": "0,0"
+              },
+              {
+                "kind": "ellipse",
+                "fill": "#ffaa00",
+                "opacity": 0.3,
+                "cx": 280,
+                "cy": 260,
+                "ry": 6,
+                "x2": 0,
+                "y2": 0,
+                "points": "0,0"
+              },
+              {
+                "kind": "ellipse",
+                "fill": "#00f0ff",
+                "opacity": 0.25,
+                "cx": 410,
+                "cy": 300,
+                "ry": 10,
+                "x2": 0,
+                "y2": 0,
+                "points": "0,0"
+              },
+              {
+                "kind": "ellipse",
+                "fill": "#ff007f",
+                "opacity": 0.2,
+                "cx": 525,
+                "cy": 280,
+                "ry": 5,
+                "x2": 0,
+                "y2": 0,
+                "points": "0,0"
+              }
+            ]
+          },
+          "created_at": "2026-12-21T07:18:05.647Z"
+        },
+        {
+          "id": "msg_f8c1dc6549febd50",
+          "chat_id": "chat_4c6c42665ded9db2",
+          "role": "user",
+          "content": "show bmw",
+          "mode": "standard",
+          "project": null,
+          "created_at": "2026-12-21T07:18:14.035Z"
+        },
+        {
+          "id": "msg_42699beecabd84e0",
+          "chat_id": "chat_4c6c42665ded9db2",
+          "role": "assistant",
+          "content": "Created concept illustration **BMW Concept Car**.\n\nA sleek, futuristic BMW concept car parked against a dark, moody backdrop with glowing blue ambient lighting reflecting off its polished metallic body.",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "created_at": "2026-12-21T07:18:14.999Z"
+        },
+        {
+          "id": "msg_728273935d4c0842",
+          "chat_id": "chat_4c6c42665ded9db2",
+          "role": "user",
+          "content": "show the bwm car logo",
+          "mode": "standard",
+          "project": null,
+          "created_at": "2026-12-21T07:18:29.382Z"
+        },
+        {
+          "id": "msg_ca5c94fe3eaec96c",
+          "chat_id": "chat_4c6c42665ded9db2",
+          "role": "assistant",
+          "content": "Created concept illustration **BMW Logo**.\n\nA close-up, high-gloss 3D rendering of the iconic BMW roundel logo, featuring crisp white and vibrant Bavarian blue quadrants framed by a polished metallic silver ring.",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "created_at": "2026-12-21T07:18:30.706Z"
+        },
+        {
+          "id": "msg_4570a7fd572fa954",
+          "chat_id": "chat_4c6c42665ded9db2",
+          "role": "user",
+          "content": "show bmw logo",
+          "mode": "standard",
+          "project": null,
+          "created_at": "2026-12-21T07:21:39.353Z"
+        },
+        {
+          "id": "msg_dbb780c9a2059cec",
+          "chat_id": "chat_4c6c42665ded9db2",
+          "role": "assistant",
+          "content": "Created concept illustration **BMW Logo**.\n\nA sleek, minimalist vector version of the classic BMW roundel logo against a clean dark backdrop.",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "created_at": "2026-12-21T07:21:40.445Z"
+        }
+      ],
+      "created_at": "2026-12-21T07:17:48.583Z",
+      "updated_at": "2026-12-21T07:21:40.445Z"
+    },
+    {
+      "id": "chat_b9cedf1003385ac1",
+      "user_id": "usr_c6288caa90cb48e4",
+      "project_id": null,
+      "title": "hello",
+      "pinned": false,
+      "mode": "standard",
+      "messages": [
+        {
+          "id": "msg_8e6c353424b365d7",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "user",
+          "content": "hello",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:46:09.279Z"
+        },
+        {
+          "id": "msg_1d15530579db80ba",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "assistant",
+          "content": "Hello! I'm **MyGPT**, your AI workspace assistant.\n\nI can help you with:\n- **Coding & debugging** (analysis, refactoring, and clean code examples)\n- **Research & quick answers** (summarized with actionable takeaways)\n- **Writing & structuring** (docs, plans, emails, and technical specs)\n\nWhat are we working on today?",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-helium",
+          "created_at": "2026-12-21T06:46:51.088Z"
+        },
+        {
+          "id": "msg_3a67e4855d282a49",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "user",
+          "content": "hello",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:46:56.470Z"
+        },
+        {
+          "id": "msg_fff297d8543db4ce",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "assistant",
+          "content": "Hi again! Ready whenever you are\u2014drop a question, a piece of code, or a task you'd like to tackle.",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-helium",
+          "created_at": "2026-12-21T06:46:57.814Z"
+        },
+        {
+          "id": "msg_dc4ffe355cfb1d55",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "user",
+          "content": "what is bwm",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:47:05.879Z"
+        },
+        {
+          "id": "msg_d0cabb6baf9ef4c8",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "assistant",
+          "content": "**BWM** can mean different things depending on the context. Here are the most common ones:\n\n| Meaning | Context | Brief Explanation |\n| :--- | :--- | :--- |\n| **Best-Worst Method** | Decision-making / Research | A multi-criteria decision-making (MCDM) method that weights options by comparing the *best* and *worst* criteria against all others. |\n| **Bandwidth Monitor** (`bwm-ng`) | Linux / Networking | A lightweight command-line tool that displays real-time network and disk I/O bandwidth usage. |\n| **Business Workflow Management** | Business / Software | Designing, automating, and optimizing recurring business processes and tasks. |\n| **Be With Me** | Texting / Slang | Informal shorthand used in chat messages. |\n| **BMW** *(possible typo)* | Automotive | *Bayerische Motoren Werke* \u2014 the German automaker known for luxury cars and motorcycles. |\n\n### Next step\nLet me know which context you're looking for (e.g., running `bwm-ng`, applying the Best-Worst Method, or something else), and I can give you a deeper breakdown or example.",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-helium",
+          "created_at": "2026-12-21T06:47:14.461Z"
+        },
+        {
+          "id": "msg_764fa2e3a144aea8",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "user",
+          "content": "what is current time in india",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:48:38.461Z"
+        },
+        {
+          "id": "msg_9af429d003c7fc36",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "assistant",
+          "content": "I don't have access to the live clock or real-time internet data in this session, so I can't show the exact current time.\n\n### Quick Reference\n- **Time zone:** Indian Standard Time (**IST**)\n- **Offset:** **UTC+5:30** *(no Daylight Saving Time)*\n\n### Quick Ways to Check\n\n**Command line (macOS / Linux):**\n```bash\nTZ=\"Asia/Kolkata\" date\n```\n\n**PowerShell (Windows):**\n```powershell\n[System.TimeZoneInfo]::ConvertTimeBySystemTimeZoneId([DateTime]::UtcNow, \"India Standard Time\")\n```\n\n**Python:**\n```python\nfrom datetime import datetime\nfrom zoneinfo import ZoneInfo\n\nprint(datetime.now(ZoneInfo(\"Asia/Kolkata\")).strftime(\"%Y-%m-%d %H:%M:%S %Z\"))\n```\n\n### Next step\nIf you're converting a specific UTC or local time to IST, share it here and I'll calculate it for you.",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-helium",
+          "created_at": "2026-12-21T06:48:44.066Z"
+        },
+        {
+          "id": "msg_0911f8253c6513a9",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "user",
+          "content": "hello",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:50:11.108Z"
+        },
+        {
+          "id": "msg_51daca2753a6d354",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "assistant",
+          "content": "Hello! How can I help you today? Feel free to share a question, task, or snippet of code.",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-helium",
+          "created_at": "2026-12-21T06:50:31.847Z"
+        },
+        {
+          "id": "msg_023f9643db14e3a7",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "user",
+          "content": "do  know about hyderabad",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:50:41.594Z"
+        },
+        {
+          "id": "msg_c73c647d51080f12",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "assistant",
+          "content": "Yes! **Hyderabad** is the capital of the southern Indian state of **Telangana** and one of India's largest metropolitan hubs. It blends centuries-old royal heritage with a booming modern tech and pharma economy.\n\n### Quick Facts\n| Aspect | Details |\n| :--- | :--- |\n| **State / Country** | Telangana, India |\n| **Nicknames** | *City of Pearls*, *City of Nizams* |\n| **Languages** | Telugu, Urdu, Hindi, English |\n| **Key Industries** | IT & Software (HITEC City / Gachibowli), Pharmaceuticals & Biotech (Genome Valley), Film (Tollywood) |\n\n### What It's Famous For\n- **History & Landmarks:**\n  - **Charminar:** The iconic 16th-century monument and mosque in the Old City.\n  - **Golconda Fort:** A massive ruined citadel known for its clever acoustics and diamond trade history (home of the Koh-i-Noor region).\n  - **Salar Jung Museum & Chowmahalla Palace:** Showcasing the wealth and art of the Nizams.\n  - **Hussain Sagar Lake & Ramoji Film City:** Major scenic and entertainment landmarks.\n- **Food:**\n  - World-famous **Hyderabadi Dum Biryani**, **Haleem** (especially during Ramadan), **Irani Chai with Osmania biscuits**, and **Double ka Meetha**.\n- **Modern Tech Hub:**\n  - Areas like **HITEC City**, **Madhapur**, and **Gachibowli** host major campuses for global companies such as Microsoft, Google, Amazon, and Apple.\n\n*(Note: There is also a historic city named **Hyderabad** in Sindh, Pakistan, if you meant that one.)*\n\n### Next step\nLet me know what you'd like to dive into\u2014such as a **travel itinerary**, **best places to eat**, **history**, **cost of living / tech job scene**, or **something about Hyderabad, Pakistan**.",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-helium",
+          "created_at": "2026-12-21T06:50:46.040Z"
+        },
+        {
+          "id": "msg_a2b524d977544b56",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "user",
+          "content": "what is bmw",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:50:56.902Z"
+        },
+        {
+          "id": "msg_d0bf264351090521",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "assistant",
+          "content": "**BMW** stands for **Bayerische Motoren Werke** (*Bavarian Motor Works*), a German multinational manufacturer of luxury vehicles, motorcycles, and engines.\n\n### Quick Facts\n| Aspect | Details |\n| :--- | :--- |\n| **Founded** | 1916 (began as an aircraft engine maker) |\n| **Headquarters** | Munich, Germany |\n| **Owned Brands** | BMW, **MINI**, and **Rolls-Royce** |\n| **Logo Meaning** | Represents the blue-and-white colors of the Bavarian flag (later also popularly associated with a spinning airplane propeller) |\n| **Known For** | Performance-oriented luxury cars, precision engineering, and driving dynamics |\n\n### Main Lineups\n- **Sedans & Coupes:** 3 Series, 5 Series, 7 Series (flagship luxury)\n- **SUVs (\"SAVs\"):** X1, X3, X5, X7\n- **Electric (BMW i):** i4, i5, i7, iX\n- **High-Performance (BMW M):** M2, M3, M4, M5\n- **Motorcycles (BMW Motorrad):** Touring, sport, and adventure bikes (e.g., R 1300 GS, S 1000 RR)\n\n### Next step\nIf you're looking for something specific\u2014like **comparing BMW models**, **BMW's history**, or **BMW pricing/availability in India**\u2014let me know and I'll break it down for you.",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-helium",
+          "created_at": "2026-12-21T06:51:04.250Z"
+        },
+        {
+          "id": "msg_2b2de7357164d104",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "user",
+          "content": "tell me current time in hyderabad",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:51:22.050Z"
+        },
+        {
+          "id": "msg_56a89302a3100f9f",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "assistant",
+          "content": "I don't have access to a live clock or real-time data in this session, so I can't show the exact current time in Hyderabad.\n\n### Time Zone Reference\n- **Hyderabad, India:** **IST (UTC+5:30)** \u2014 no Daylight Saving Time\n- **Hyderabad, Pakistan** *(if applicable)*: **PKT (UTC+5:00)** \u2014 no Daylight Saving Time\n\n### Quick Check (Terminal)\n```bash\n# Hyderabad, India\nTZ=\"Asia/Kolkata\" date\n```\n\nIf you share your current local time or a UTC time, I can convert it to Hyderabad time right away.",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-helium",
+          "created_at": "2026-12-21T06:51:57.918Z"
+        },
+        {
+          "id": "msg_5687f1e8e3d01532",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "user",
+          "content": "can tell me time now",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:52:45.176Z"
+        },
+        {
+          "id": "msg_86ba2748b681d2cd",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "assistant",
+          "content": "I still can't see the live time because I don't have access to a real-time clock or your device's time.\n\n### Fast ways to check right now\n- **Device:** Check the clock in the corner of your screen or phone.\n- **Browser:** Search `time in Hyderabad` on Google.\n- **Terminal:**\n  ```bash\n  # Hyderabad, India (IST, UTC+5:30)\n  TZ=\"Asia/Kolkata\" date\n  ```\n\nIf you paste your local time (or UTC time) and city, I'll convert it for you right away.",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-helium",
+          "created_at": "2026-12-21T06:53:04.465Z"
+        },
+        {
+          "id": "msg_aff99866c2b1bdd4",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "user",
+          "content": "can tell me time now",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:52:30.072Z"
+        },
+        {
+          "id": "msg_8c9a2f39f84e6ae2",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "assistant",
+          "content": "I still don't have access to a live clock, your device's time, or live web tools in this chat, so I can't see the exact time right now.\n\n### Fastest Ways to Check\n- **Device / Browser:** Look at your device's status bar, or search `time now in Hyderabad` in your browser.\n- **Browser Console / Node.js:**\n  ```javascript\n  new Intl.DateTimeFormat('en-IN', {\n    timeZone: 'Asia/Kolkata',\n    timeStyle: 'medium',\n    dateStyle: 'medium',\n  }).format(new Date());\n  ```\n\nIf you paste your current local time or time zone, I can convert it for you immediately.",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-helium",
+          "created_at": "2026-12-21T06:53:06.677Z"
+        },
+        {
+          "id": "msg_5cd033217a5cb7b3",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "user",
+          "content": "today date",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:53:34.184Z"
+        },
+        {
+          "id": "msg_4ba7005f1a88f816",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "assistant",
+          "content": "Today's date in **Hyderabad (IST, UTC+5:30)** is:\n\n### [DDD] Month [DD], YYYY\n\n*(Note: This depends on when you ask. I'm operating on my own system timestamp, which may differ from your local clock.)*\n\n### If you want to check yourself\n```bash\n# In a terminal (Linux/macOS/WSL):\nTZ=\"Asia/Kolkata\" date\n```\n\nIf you tell me your city / time zone, I can format today's date for you exactly how you'd like.",
+          "mode": "standard",
+          "provider": "free-llm",
+          "model": "auto",
+          "created_at": "2026-12-21T06:54:10.357Z"
+        },
+        {
+          "id": "msg_62ad6380b2a67328",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "user",
+          "content": "hyderabad today date",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:54:51.093Z"
+        },
+        {
+          "id": "msg_9c99ac55f9d453af",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "assistant",
+          "content": "Sorry about the placeholder text in the last message\u2014I don't have access to a live clock, today's real-time date, or web search in this session, so I can't tell you today's actual date in Hyderabad.\n\n### Quick Ways to Check\n- **Browser:** Search `today date in Hyderabad` on Google.\n- **Terminal (Linux/macOS/WSL):**\n  ```bash\n  TZ=\"Asia/Kolkata\" date \"+%A, %B %d, %Y\"\n  ```\n- **JavaScript (Browser Console / Node.js):**\n  ```javascript\n  new Intl.DateTimeFormat('en-IN', {\n    timeZone: 'Asia/Kolkata',\n    dateStyle: 'full',\n  }).format(new Date());\n  ```\n\nIf you share your local date and time, I can convert it to Hyderabad time (**IST, UTC+5:30**) for you.",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-helium",
+          "created_at": "2026-12-21T06:55:09.634Z"
+        },
+        {
+          "id": "msg_7666c7780c36e009",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "user",
+          "content": "helo",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:57:40.535Z"
+        },
+        {
+          "id": "msg_1db19d4ef5758829",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "assistant",
+          "content": "Hello! \u2705 How can I help you today?\n\n(If you need the current time, date, timezone conversion, or anything else\u2014just let me know.)",
+          "mode": "standard",
+          "provider": "free-llm",
+          "model": "auto",
+          "created_at": "2026-12-21T06:58:15.504Z"
+        },
+        {
+          "id": "msg_ee922625dfffda87",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "user",
+          "content": "urrent time, date, timezone c",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:58:33.653Z"
+        },
+        {
+          "id": "msg_362733c647b6012a",
+          "chat_id": "chat_b9cedf1003385ac1",
+          "role": "assistant",
+          "content": "### Current Time\n> \u26a0\ufe0f **I don't have a live clock** in this chat session, so I can't show you the exact right\u2011now time. Use one of these methods:\n\n| Method | Command / Link |\n|--------|----------------|\n| **Browser** | Search `time now in Hyderabad` on Google. |\n| **Terminal (Linux/macOS/WSL)** | `TZ=\"Asia/Kolkata\" date` |\n| **JavaScript (Node / Browser Console)** | `new Intl.DateTimeFormat('en-IN', { timeZone: 'Asia/Kolkata', timeStyle: 'medium' }).format(new Date())` |\n\n### Timezone Conversion (if you tell me your time)\nIf you paste **your current time** and **your city / timezone**, I'll instantly convert it to **Hyderabad (IST, UTC+5:30)**.\n\n---\n\n### Quick Reference: Hyderabad Time (IST)\n- **Standard Time:** UTC+5:30\n- **Abbreviation:** IST\n- **Never observes DST**\n\n---\n\n*Let me know your local time or city, and I\u2019ll convert it for you right away.*",
+          "mode": "standard",
+          "provider": "free-llm",
+          "model": "auto",
+          "created_at": "2026-12-21T06:59:11.648Z"
+        }
+      ],
+      "created_at": "2026-12-21T06:46:09.279Z",
+      "updated_at": "2026-12-21T06:59:11.648Z"
+    },
+    {
+      "id": "chat_581cf44163c8ac9e",
+      "user_id": "usr_920649cb2e852239",
+      "project_id": null,
+      "title": "what is bmw",
+      "pinned": false,
+      "mode": "standard",
+      "messages": [
+        {
+          "id": "msg_76dda014b16c7a38",
+          "chat_id": "chat_581cf44163c8ac9e",
+          "role": "user",
+          "content": "what is bmw",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:42:34.430Z"
+        },
+        {
+          "id": "msg_22b0b2670db792c4",
+          "chat_id": "chat_581cf44163c8ac9e",
+          "role": "assistant",
+          "content": "**BMW** (short for **Bayerische Motoren Werke AG**, or *Bavarian Motor Works* in English) is a German multinational manufacturer of luxury vehicles and motorcycles.\n\n### Quick Facts\n\n| Attribute | Details |\n| :--- | :--- |\n| **Founded** | 1916 |\n| **Headquarters** | Munich, Bavaria, Germany |\n| **Core Products** | Luxury cars, SUVs, electric vehicles, motorcycles |\n| **Subsidiary Brands** | MINI, Rolls-Royce Motor Cars |\n| **Performance Division** | BMW M |\n| **Electric Sub-brand** | BMW i |\n\n### What It's Known For\n* **Automobiles:** Sedans and coupes (e.g., 3 Series, 5 Series, 7 Series), SUVs marketed as \"Sports Activity Vehicles\" (e.g., X1\u2013X7), and electric models (e.g., i4, i5, iX).\n* **Motorcycles:** Produced under **BMW Motorrad**, ranging from touring bikes to sport and adventure bikes.\n* **Origins:** Originally founded to manufacture aircraft engines; its blue-and-white roundel logo references the Bavarian flag colors.\n\n---\n\n**Want to dive deeper?** Let me know if you're interested in a specific BMW model, comparing it with rivals (like Mercedes-Benz or Audi), or learning about its EV lineup.",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-helium",
+          "created_at": "2026-12-21T06:42:49.136Z"
+        },
+        {
+          "id": "msg_2a414b9891aed9d8",
+          "chat_id": "chat_581cf44163c8ac9e",
+          "role": "user",
+          "content": "can you show me the models",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:43:06.214Z"
+        },
+        {
+          "id": "msg_904bc5980fba5ea2",
+          "chat_id": "chat_581cf44163c8ac9e",
+          "role": "assistant",
+          "content": "Here is an overview of BMW's core vehicle lineup, grouped by category. *(Exact model availability varies by country and model year.)*\n\n### Sedans, Coupes & Hatchbacks\n| Model | Style / Size |\n| :--- | :--- |\n| **1 Series** | Compact hatchback *(primarily outside North America)* |\n| **2 Series** | Compact coupe, Gran Coupe (4-door), & Active Tourer |\n| **3 Series** | Compact executive sedan & Touring (wagon) |\n| **4 Series** | Coupe, Convertible, & Gran Coupe |\n| **5 Series** | Mid-size executive sedan & Touring |\n| **7 Series** | Full-size flagship luxury sedan |\n| **8 Series** | Grand touring Coupe, Convertible, & Gran Coupe |\n| **Z4** | Two-seat convertible roadster |\n\n### SUVs (BMW X Series)\nOdd numbers are traditional SUVs; even numbers are sportier \"coupe-style\" SUVs with sloped rooflines.\n\n| Model | Style / Size |\n| :--- | :--- |\n| **X1 / X2** | Subcompact SUV / Coupe-SUV |\n| **X3 / X4** | Compact SUV / Coupe-SUV |\n| **X5 / X6** | Mid-size SUV / Coupe-SUV |\n| **X7** | Full-size 3-row SUV |\n| **XM** | Flagship plug-in hybrid performance SUV |\n\n### Electric Vehicles (BMW i)\n| Model | Electric Equivalent Of |\n| :--- | :--- |\n| **iX1 / iX2** | Compact electric SUVs *(primarily outside North America)* |\n| **iX3** | Compact electric SUV *(outside North America)* |\n| **i4** | 4 Series Gran Coupe |\n| **i5** | 5 Series sedan & Touring |\n| **i7** | 7 Series flagship sedan |\n| **iX** | Dedicated mid-size electric SUV |\n\n### Performance Division (BMW M)\nBMW splits performance into two tiers:\n* **Full M Models:** Track-tuned versions such as the **M2**, **M3**, **M4**, **M5**, **M8**, **X5 M**, **X6 M**, and **XM**.\n* **M Performance Trims:** Sportier everyday variants of standard cars (e.g., *M240i, M340i, i4 M50, X3 M50*).\n\n---\n\n**Next steps:** Are you shopping for a specific type (like a daily sedan, SUV, or EV), or would you like to see specs, pricing ranges, or motorcycle models (**BMW Motorrad**)?",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-helium",
+          "created_at": "2026-12-21T06:43:13.407Z"
+        },
+        {
+          "id": "msg_b2d1c5af74df4096",
+          "chat_id": "chat_581cf44163c8ac9e",
+          "role": "user",
+          "content": "what is price of 340I in india",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:43:40.124Z"
+        },
+        {
+          "id": "msg_735ab0178c813de8",
+          "chat_id": "chat_581cf44163c8ac9e",
+          "role": "assistant",
+          "content": "In India, the car is sold as the **BMW M340i xDrive** (locally assembled). Prices vary by model year, special editions, and state taxes.\n\n### Estimated Price in India\n\n| Price Type | Approximate Range |\n| :--- | :--- |\n| **Ex-Showroom (Standard)** | **\u20b974.90 lakh** *(recent MY2025 pricing)* |\n| **Ex-Showroom (Special Editions, e.g., 50 Jahre)** | **\u20b976.90 lakh** |\n| **On-Road (Estimated)** | **\u20b985 lakh \u2013 \u20b994+ lakh** *(depending on city)* |\n\n> *Note: Live dealership pricing may have changed since my last update. Final on-road cost depends heavily on state RTO road tax (e.g., significantly higher in Bengaluru vs. Delhi), insurance, 1% TCS, and optional packages.*\n\n### Quick Specs Snapshot\n* **Engine:** 3.0L inline-6 turbo-petrol (with 48V mild-hybrid)\n* **Output:** 374 hp / 500 Nm\n* **Transmission & Drive:** 8-speed automatic, xDrive AWD\n* **0\u2013100 km/h:** 4.4 seconds\n\n---\n\n**Next steps:**\n* Check the exact price for your city on BMW India's official configurator (`bmw.in`) or by requesting a quote from a local dealership.\n* If you'd like, share your **city** for a rough on-road breakdown, or ask to compare the M340i against rivals like the **Mercedes-AMG C 43** or **Audi S5 Sportback**.",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-helium",
+          "created_at": "2026-12-21T06:43:45.190Z"
+        }
+      ],
+      "created_at": "2026-12-21T06:42:34.430Z",
+      "updated_at": "2026-12-21T06:43:45.190Z"
+    },
+    {
+      "id": "chat_155000f5bbb087e3",
+      "user_id": "usr_920649cb2e852239",
+      "project_id": null,
+      "title": "hii",
+      "pinned": false,
+      "mode": "standard",
+      "messages": [
+        {
+          "id": "msg_35b938cd0d6a509b",
+          "chat_id": "chat_155000f5bbb087e3",
+          "role": "user",
+          "content": "hii",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:30:29.491Z"
+        },
+        {
+          "id": "msg_bc3bbae13b592db9",
+          "chat_id": "chat_155000f5bbb087e3",
+          "role": "assistant",
+          "content": "Hi! How can I help you today? \n\nWhether you need to debug code, research something, draft documentation, or plan out a task, just let me know what you're working on.",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-helium",
+          "created_at": "2026-12-21T06:30:31.612Z"
+        },
+        {
+          "id": "msg_b27142b8f571287a",
+          "chat_id": "chat_155000f5bbb087e3",
+          "role": "user",
+          "content": "what is python",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:30:41.294Z"
+        },
+        {
+          "id": "msg_0949b1799fa8d153",
+          "chat_id": "chat_155000f5bbb087e3",
+          "role": "assistant",
+          "content": "**Python** is a high-level, general-purpose programming language known for its clean, readable syntax\u2014often described as reading close to plain English. Created by Guido van Rossum and first released in 1991, it is one of the most widely used languages in the world for both beginners and experienced engineers.\n\n### Key Characteristics\n* **Readable & concise:** Uses indentation instead of curly braces, reducing visual clutter.\n* **Interpreted:** Code runs line by line without a separate compilation step, making prototyping fast.\n* **Dynamically typed:** You don't have to explicitly declare variable types (e.g., `int` or `string`).\n* **Rich ecosystem:** Ships with a large standard library (\"batteries included\") and has hundreds of thousands of third-party packages via `pip`.\n\n### Simple Example\n```python\ndef greet(name):\n    return f\"Hello, {name}! Welcome to Python.\"\n\n# Loop through a list of names\nfor person in [\"Alice\", \"Bob\"]:\n    print(greet(person))\n```\n\n### Common Use Cases\n| Domain | What Python Does | Popular Libraries |\n| :--- | :--- | :--- |\n| **Data Science & AI** | Data analysis, machine learning, LLMs | `pandas`, `NumPy`, `PyTorch`, `scikit-learn` |\n| **Web Development** | Backend APIs and full-stack web apps | `Django`, `FastAPI`, `Flask` |\n| **Automation & Scripting** | File management, web scraping, repetitive tasks | `pathlib`, `requests`, `BeautifulSoup` |\n| **DevOps & Testing** | Automated testing, infrastructure scripting | `pytest`, `Ansible` |\n\n### Suggested Next Steps\n1. **Install Python:** Download the latest version from [python.org](https://www.python.org/downloads/) (or run it in the browser with no setup using Google Colab / Replit).\n2. **Pick a track:** Decide whether you want to explore *fundamentals*, *automation*, *web dev*, or *data/AI*.\n3. **Ask to dive in:** Let me know what goal you have in mind, and I can put together a starter roadmap or walk you through your first script.",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-helium",
+          "created_at": "2026-12-21T06:30:48.266Z"
+        },
+        {
+          "id": "msg_f3f4ee4d8c811064",
+          "chat_id": "chat_155000f5bbb087e3",
+          "role": "user",
+          "content": "write a small program in python and java\\",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:31:46.721Z"
+        },
+        {
+          "id": "msg_40f2e8989c59373a",
+          "chat_id": "chat_155000f5bbb087e3",
+          "role": "assistant",
+          "content": "Here is the same small program\u2014an **Even or Odd Number Checker**\u2014written in both Python and Java so you can easily compare the two languages.\n\n---\n\n### Python (`even_odd.py`)\n```python\nnum = int(input(\"Enter a number: \"))\n\nif num % 2 == 0:\n    print(f\"{num} is even.\")\nelse:\n    print(f\"{num} is odd.\")\n```\n\n**Run it:**\n```bash\npython even_odd.py\n```\n\n---\n\n### Java (`EvenOdd.java`)\n```java\nimport java.util.Scanner;\n\npublic class EvenOdd {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        System.out.print(\"Enter a number: \");\n        int num = scanner.nextInt();\n\n        if (num % 2 == 0) {\n            System.out.println(num + \" is even.\");\n        } else {\n            System.out.println(num + \" is odd.\");\n        }\n\n        scanner.close();\n    }\n}\n```\n\n**Run it:**\n```bash\njavac EvenOdd.java\njava EvenOdd\n```\n\n---\n\n### Key Differences at a Glance\n\n| Feature | Python | Java |\n| :--- | :--- | :--- |\n| **Structure** | Runs directly top-to-bottom | Must live inside a `class` and `main` method |\n| **Types** | Dynamic (no type declaration needed) | Static (e.g., `int num`) |\n| **Code blocks** | Indentation | Curly braces `{ }` and semicolons `;` |\n| **Execution** | Interpreted directly | Compiled to bytecode first (`javac`), then run (`java`) |\n\n### Next Steps\n* **Try extending it:** Add a loop so the program keeps asking for numbers until the user types `quit`.\n* **Add error handling:** Handle cases where someone enters text instead of a number (`try/except` in Python, `try/catch` in Java).\n* Let me know if you'd like to see a slightly bigger example\u2014like a simple calculator or number-guessing game\u2014in both languages!",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-helium",
+          "sources": [
+            {
+              "url": "https://github.com/swarajreddy123/ExcelRbatch6"
+            }
+          ],
+          "created_at": "2026-12-21T06:31:51.802Z"
+        }
+      ],
+      "created_at": "2026-12-21T06:30:29.491Z",
+      "updated_at": "2026-12-21T06:31:51.802Z"
+    },
+    {
+      "id": "chat_a6ea976a53cb71a3",
+      "user_id": "usr_920649cb2e852239",
+      "project_id": "proj_3f22029d52cbd80b",
+      "title": "Free LLM fallback chain design",
+      "pinned": true,
+      "mode": "thinking",
+      "created_at": "2026-12-19T06:30:23.566Z",
+      "updated_at": "2026-12-21T04:30:23.566Z",
+      "messages": [
+        {
+          "id": "msg_4887f039d3c4cd3a",
+          "chat_id": "chat_a6ea976a53cb71a3",
+          "role": "user",
+          "content": "Outline the provider fallback order for our MyGPT backend using free-tier APIs.",
+          "mode": "thinking",
+          "created_at": "2026-12-19T06:30:23.566Z"
+        },
+        {
+          "id": "msg_25c4f2d4ae41e4d2",
+          "chat_id": "chat_a6ea976a53cb71a3",
+          "role": "assistant",
+          "mode": "thinking",
+          "provider": "workspace-seed",
+          "model": "gemini-helium",
+          "content": "Here is the active server-side routing chain configured in your backend:\n\n1. **Google Gemini (`gemini-helium`)** \u2014 Primary route when `GEMINI_API_KEY` is configured, supporting fast chat, `thinking_level`, and live `google_search` grounding.\n2. **OpenAI (`gpt-4o-mini`)** \u2014 Activates automatically when `OPENAI_API_KEY` is provided.\n3. **Groq (`llama-3.3-70b-versatile`)** \u2014 Free-tier OpenAI-compatible inference when `GROQ_API_KEY` is set.\n4. **OpenRouter (`meta-llama/llama-3.3-70b-instruct:free`)** \u2014 Free-tier model catalog route.\n5. **Anonymous OpenAI-compatible endpoint (`https://flm.stonech.at/v1`)** \u2014 Zero-signup fallback (`FREE_LLM_BASE_URL` / `FREE_LLM_API_KEY`).\n\nAll provider keys stay strictly on the server via environment variables.",
+          "created_at": "2026-12-19T06:30:27.566Z"
+        }
+      ]
+    },
+    {
+      "id": "chat_059545c70242a611",
+      "user_id": "usr_920649cb2e852239",
+      "project_id": "proj_54c8c78578148125",
+      "title": "Workspace architecture brief",
+      "pinned": false,
+      "mode": "standard",
+      "created_at": "2026-12-20T06:30:23.566Z",
+      "updated_at": "2026-12-21T01:30:23.566Z",
+      "messages": [
+        {
+          "id": "msg_56dce1839481f0a3",
+          "chat_id": "chat_059545c70242a611",
+          "role": "user",
+          "content": "Summarize the core visual assets stored in the gallery.",
+          "mode": "standard",
+          "created_at": "2026-12-20T06:30:23.566Z"
+        },
+        {
+          "id": "msg_4147524e5df7f03d",
+          "chat_id": "chat_059545c70242a611",
+          "role": "assistant",
+          "mode": "standard",
+          "provider": "workspace-seed",
+          "model": "gemini-helium",
+          "content": "Your workspace includes two curated architectural and studio references inside the **Images Gallery** and **File Library**:\n\n- **Alpine Concrete Pavilion** \u2014 Blue-hour architectural study exploring muted slate tones and glass transparency.\n- **Ceramic Studio Still Life** \u2014 Minimal daylight desk study with matte off-white and charcoal geometric forms.\n\nYou can upload additional images in the **Library** tab or generate fresh vector concept illustrations directly in chat using the **Create Image** mode.",
+          "created_at": "2026-12-20T06:30:26.566Z"
+        }
+      ]
+    },
+    {
+      "id": "chat_e93b3de968e5cf3f",
+      "user_id": "usr_c6288caa90cb48e4",
+      "project_id": "proj_804735c78c998a0a",
+      "title": "Free LLM fallback chain design",
+      "pinned": true,
+      "mode": "standard",
+      "created_at": "2026-12-19T06:44:21.854Z",
+      "updated_at": "2026-12-21T06:44:58.893Z",
+      "messages": [
+        {
+          "id": "msg_78c506b038aea84e",
+          "chat_id": "chat_e93b3de968e5cf3f",
+          "role": "user",
+          "content": "Outline the provider fallback order for our MyGPT backend using free-tier APIs.",
+          "mode": "thinking",
+          "created_at": "2026-12-19T06:44:21.854Z"
+        },
+        {
+          "id": "msg_78dc2ca5f7f39811",
+          "chat_id": "chat_e93b3de968e5cf3f",
+          "role": "assistant",
+          "mode": "thinking",
+          "provider": "workspace-seed",
+          "model": "gemini-helium",
+          "content": "Here is the active server-side routing chain configured in your backend:\n\n1. **Google Gemini (`gemini-helium`)** \u2014 Primary route when `GEMINI_API_KEY` is configured, supporting fast chat, `thinking_level`, and live `google_search` grounding.\n2. **OpenAI (`gpt-4o-mini`)** \u2014 Activates automatically when `OPENAI_API_KEY` is provided.\n3. **Groq (`llama-3.3-70b-versatile`)** \u2014 Free-tier OpenAI-compatible inference when `GROQ_API_KEY` is set.\n4. **OpenRouter (`meta-llama/llama-3.3-70b-instruct:free`)** \u2014 Free-tier model catalog route.\n5. **Anonymous OpenAI-compatible endpoint (`https://flm.stonech.at/v1`)** \u2014 Zero-signup fallback (`FREE_LLM_BASE_URL` / `FREE_LLM_API_KEY`).\n\nAll provider keys stay strictly on the server via environment variables.",
+          "created_at": "2026-12-19T06:44:25.854Z"
+        },
+        {
+          "id": "msg_3cca55ac681f7173",
+          "chat_id": "chat_e93b3de968e5cf3f",
+          "role": "user",
+          "content": "hello",
+          "mode": "standard",
+          "created_at": "2026-12-21T06:44:28.105Z"
+        },
+        {
+          "id": "msg_bf70a7ef03c1c0cf",
+          "chat_id": "chat_e93b3de968e5cf3f",
+          "role": "assistant",
+          "content": "Hello! How can I help you today? \n\nWhether you're working on your **Express/TypeScript** backend, refining provider fallback logic, adding input validation, or debugging an endpoint, just let me know what you'd like to tackle.",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-helium",
+          "created_at": "2026-12-21T06:44:58.893Z"
+        }
+      ]
+    },
+    {
+      "id": "chat_a045f6429d6b6ba6",
+      "user_id": "usr_c6288caa90cb48e4",
+      "project_id": "proj_4f01f8447adb75eb",
+      "title": "Workspace architecture brief",
+      "pinned": false,
+      "mode": "standard",
+      "created_at": "2026-12-20T06:44:21.854Z",
+      "updated_at": "2026-12-21T01:44:21.854Z",
+      "messages": [
+        {
+          "id": "msg_091506ae882ffa60",
+          "chat_id": "chat_a045f6429d6b6ba6",
+          "role": "user",
+          "content": "Summarize the core visual assets stored in the gallery.",
+          "mode": "standard",
+          "created_at": "2026-12-20T06:44:21.854Z"
+        },
+        {
+          "id": "msg_0082b925e995f5e1",
+          "chat_id": "chat_a045f6429d6b6ba6",
+          "role": "assistant",
+          "mode": "standard",
+          "provider": "workspace-seed",
+          "model": "gemini-helium",
+          "content": "Your workspace includes two curated architectural and studio references inside the **Images Gallery** and **File Library**:\n\n- **Alpine Concrete Pavilion** \u2014 Blue-hour architectural study exploring muted slate tones and glass transparency.\n- **Ceramic Studio Still Life** \u2014 Minimal daylight desk study with matte off-white and charcoal geometric forms.\n\nYou can upload additional images in the **Library** tab or generate fresh vector concept illustrations directly in chat using the **Create Image** mode.",
+          "created_at": "2026-12-20T06:44:24.854Z"
+        }
+      ]
+    },
+    {
+      "id": "chat_6d00d371f206e0e9",
+      "user_id": "usr_a18f0482c5e58ef4",
+      "project_id": "proj_89fcd3d46f2feb73",
+      "title": "Free LLM fallback chain design",
+      "pinned": true,
+      "mode": "standard",
+      "created_at": "2026-12-19T07:05:15.226Z",
+      "updated_at": "2026-12-21T07:50:58.884Z",
+      "messages": [
+        {
+          "id": "msg_e46c7927d375361d",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "user",
+          "content": "Outline the provider fallback order for our MyGPT backend using free-tier APIs.",
+          "mode": "thinking",
+          "created_at": "2026-12-19T07:05:15.226Z"
+        },
+        {
+          "id": "msg_d9847f99a9f7f39c",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "assistant",
+          "mode": "thinking",
+          "provider": "workspace-seed",
+          "model": "gemini-helium",
+          "content": "Here is the active server-side routing chain configured in your backend:\n\n1. **Google Gemini (`gemini-helium`)** \u2014 Primary route when `GEMINI_API_KEY` is configured, supporting fast chat, `thinking_level`, and live `google_search` grounding.\n2. **OpenAI (`gpt-4o-mini`)** \u2014 Activates automatically when `OPENAI_API_KEY` is provided.\n3. **Groq (`llama-3.3-70b-versatile`)** \u2014 Free-tier OpenAI-compatible inference when `GROQ_API_KEY` is set.\n4. **OpenRouter (`meta-llama/llama-3.3-70b-instruct:free`)** \u2014 Free-tier model catalog route.\n5. **Anonymous OpenAI-compatible endpoint (`https://flm.stonech.at/v1`)** \u2014 Zero-signup fallback (`FREE_LLM_BASE_URL` / `FREE_LLM_API_KEY`).\n\nAll provider keys stay strictly on the server via environment variables.",
+          "created_at": "2026-12-19T07:05:19.226Z"
+        },
+        {
+          "id": "msg_fce5feb39331cf70",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "user",
+          "content": "hello",
+          "mode": "standard",
+          "project": null,
+          "created_at": "2026-12-21T07:05:22.171Z"
+        },
+        {
+          "id": "msg_297587c4cf2096c0",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "assistant",
+          "content": "Hello! How can I assist you with your Express/TypeScript workspace or backend project today?",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "created_at": "2026-12-21T07:05:55.287Z"
+        },
+        {
+          "id": "msg_89767ef6c4bb89b5",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "user",
+          "content": "hello",
+          "mode": "standard",
+          "project": null,
+          "created_at": "2026-12-21T07:05:37.349Z"
+        },
+        {
+          "id": "msg_e95ae45c420f0432",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "assistant",
+          "content": "Hello! How can I assist you with your Express/TypeScript workspace or backend configuration today?",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "created_at": "2026-12-21T07:06:11.103Z"
+        },
+        {
+          "id": "msg_173eb40d8c101829",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "user",
+          "content": "hello",
+          "mode": "standard",
+          "project": null,
+          "created_at": "2026-12-21T07:07:04.228Z"
+        },
+        {
+          "id": "msg_7cefb065e582c68f",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "assistant",
+          "content": "Hello! How can I help you today?",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "created_at": "2026-12-21T07:07:37.413Z"
+        },
+        {
+          "id": "msg_a909b1c9e2b9bdc0",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "user",
+          "content": "write hello world in java",
+          "mode": "standard",
+          "project": null,
+          "created_at": "2026-12-21T07:08:15.921Z"
+        },
+        {
+          "id": "msg_34b98a5b4a084444",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "assistant",
+          "content": "Here is a standard \"Hello, World!\" program in Java:\n\n```java\npublic class HelloWorld {\n    public static void main(String[] args) {\n        System.out.println(\"Hello, World!\");\n    }\n}\n```\n\n### How to run it:\n1. Save the code in a file named `HelloWorld.java`.\n2. Open your terminal or command prompt and compile the code:\n   ```bash\n   javac HelloWorld.java\n   ```\n3. Run the compiled class:\n   ```bash\n   java HelloWorld\n   ```",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "created_at": "2026-12-21T07:08:20.125Z"
+        },
+        {
+          "id": "msg_6e0a3f99d9d0731b",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "user",
+          "content": "write hello world code in python",
+          "mode": "standard",
+          "project": null,
+          "created_at": "2026-12-21T07:08:48.385Z"
+        },
+        {
+          "id": "msg_747eb2310aa935fa",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "assistant",
+          "content": "Here is a \"Hello, World!\" program in Python:\n\n```python\nprint(\"Hello, World!\")\n```\n\n### How to run it:\n1. Save the code in a file named `hello.py`.\n2. Open your terminal or command prompt and run it:\n   ```bash\n   python hello.py\n   ```\n   *(On some systems, you may need to use `python3 hello.py`).*",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "created_at": "2026-12-21T07:08:50.744Z"
+        },
+        {
+          "id": "msg_72f270ed099dce1e",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "user",
+          "content": "show image of bmw logo",
+          "mode": "standard",
+          "project": null,
+          "created_at": "2026-12-21T07:11:13.313Z"
+        },
+        {
+          "id": "msg_374bda4eedab5941",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "assistant",
+          "content": "I cannot directly display images, but you can view the official BMW logo by searching for it on [Google Images](https://www.google.com/search?tbm=isch&q=bmw+logo). \n\nThe classic BMW logo features a circular black outer ring with the company name (\"BMW\"), enclosing a inner quadrant divided into blue and white sections representing the historic colors of the Free State of Bavaria (though popularly styled to resemble a spinning airplane propeller against a blue sky, nodding to the brand's aviation engine roots).",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "created_at": "2026-12-21T07:11:14.561Z"
+        },
+        {
+          "id": "msg_e658a342e5960373",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "user",
+          "content": "what is ktm",
+          "mode": "standard",
+          "project": null,
+          "created_at": "2026-12-21T07:13:15.590Z"
+        },
+        {
+          "id": "msg_b0a4d9c6c04ddba6",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "assistant",
+          "content": "KTM is an Austrian motorcycle and sports car manufacturer best known for its high-performance dirt bikes, dual-sport motorcycles, and aggressive naked street bikes like the Duke series. The brand is famous for its signature bright orange color and its dominant success in off-road racing, especially the Dakar Rally.",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "created_at": "2026-12-21T07:13:18.359Z"
+        },
+        {
+          "id": "msg_16e8bc2921781acf",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "user",
+          "content": "how image of bwm car",
+          "mode": "standard",
+          "project": null,
+          "created_at": "2026-12-21T07:29:39.156Z"
+        },
+        {
+          "id": "msg_5908f73334f8a0cb",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "assistant",
+          "content": "You can view photos of BMW cars by searching for them on [Google Images](https://www.google.com/search?tbm=isch&q=bmw+cars). \n\nDid you have a specific model in mind, like the M3 or the i4?",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "created_at": "2026-12-21T07:29:40.266Z"
+        },
+        {
+          "id": "msg_a60536294f66402e",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "user",
+          "content": "generated car image",
+          "mode": "create-image",
+          "tools": [
+            {
+              "id": "create-image",
+              "title": "Create image",
+              "pillLabel": "Create image",
+              "icon": "bi-palette",
+              "accent": "sky"
+            }
+          ],
+          "project": null,
+          "created_at": "2026-12-21T07:31:53.352Z"
+        },
+        {
+          "id": "msg_36f651eda2dd0608",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "assistant",
+          "content": "Created concept illustration **Minimalist Car Design**.\n\nA crisp geometric illustration representing a generated car concept.\n\n> *Note: Photorealistic image generation requires a billing-enabled Gemini API key in **Settings > Secrets**, so a vector concept illustration was created instead.*",
+          "mode": "create-image",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "concept_graphic": {
+            "title": "Minimalist Car Design",
+            "caption": "A crisp geometric illustration representing a generated car concept.",
+            "background": "#0f172a",
+            "accent": "#0ea5e9",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 160,
+                "y": 180,
+                "width": 320,
+                "height": 70,
+                "rx": 16,
+                "ry": 16,
+                "x1": 0,
+                "y1": 0,
+                "x2": 0,
+                "y2": 0,
+                "points": "0,0"
+              },
+              {
+                "kind": "polygon",
+                "fill": "#38bdf8",
+                "x1": 0,
+                "y1": 0,
+                "x2": 0,
+                "y2": 0,
+                "points": "240,180 290,120 410,120 450,180"
+              },
+              {
+                "kind": "circle",
+                "cx": 230,
+                "cy": 250,
+                "r": 30,
+                "x1": 0,
+                "y1": 0,
+                "x2": 0,
+                "y2": 0,
+                "points": "0,0"
+              },
+              {
+                "kind": "circle",
+                "cx": 410,
+                "cy": 250,
+                "r": 30,
+                "x1": 0,
+                "y1": 0,
+                "x2": 0,
+                "y2": 0,
+                "points": "0,0"
+              },
+              {
+                "kind": "circle",
+                "cx": 230,
+                "cy": 250,
+                "r": 12,
+                "x1": 0,
+                "y1": 0,
+                "x2": 0,
+                "y2": 0,
+                "points": "0,0"
+              },
+              {
+                "kind": "circle",
+                "cx": 410,
+                "cy": 250,
+                "r": 12,
+                "x1": 0,
+                "y1": 0,
+                "x2": 0,
+                "y2": 0,
+                "points": "0,0"
+              }
+            ]
+          },
+          "created_at": "2026-12-21T07:31:56.303Z"
+        },
+        {
+          "id": "msg_67c694fce36adc9d",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "user",
+          "content": "hello",
+          "mode": "standard",
+          "project": null,
+          "created_at": "2026-12-21T07:50:58.089Z"
+        },
+        {
+          "id": "msg_722dd83a05b7fb56",
+          "chat_id": "chat_6d00d371f206e0e9",
+          "role": "assistant",
+          "content": "Hey there! What's on your mind today?",
+          "mode": "standard",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "created_at": "2026-12-21T07:50:58.884Z"
+        }
+      ]
+    },
+    {
+      "id": "chat_a2ea20455d8cca26",
+      "user_id": "usr_a18f0482c5e58ef4",
+      "project_id": "proj_61740be0d8134578",
+      "title": "Workspace architecture brief",
+      "pinned": false,
+      "mode": "standard",
+      "created_at": "2026-12-20T07:05:15.226Z",
+      "updated_at": "2026-12-21T02:05:15.226Z",
+      "messages": [
+        {
+          "id": "msg_ea59d0e34d39a8f9",
+          "chat_id": "chat_a2ea20455d8cca26",
+          "role": "user",
+          "content": "Summarize the core visual assets stored in the gallery.",
+          "mode": "standard",
+          "created_at": "2026-12-20T07:05:15.226Z"
+        },
+        {
+          "id": "msg_7f17edcb3fee812e",
+          "chat_id": "chat_a2ea20455d8cca26",
+          "role": "assistant",
+          "mode": "standard",
+          "provider": "workspace-seed",
+          "model": "gemini-helium",
+          "content": "Your workspace includes two curated architectural and studio references inside the **Images Gallery** and **File Library**:\n\n- **Alpine Concrete Pavilion** \u2014 Blue-hour architectural study exploring muted slate tones and glass transparency.\n- **Ceramic Studio Still Life** \u2014 Minimal daylight desk study with matte off-white and charcoal geometric forms.\n\nYou can upload additional images in the **Library** tab or generate fresh vector concept illustrations directly in chat using the **Create Image** mode.",
+          "created_at": "2026-12-20T07:05:18.226Z"
+        }
+      ]
+    }
+  ],
+  "library_files": [
+    {
+      "id": "file_7c8000a9f2dbc12b",
+      "user_id": "usr_920649cb2e852239",
+      "name": "alpine-concrete-pavilion.jpg",
+      "category": "image",
+      "mime_type": "image/jpeg",
+      "size_bytes": 284120,
+      "url": "/src/assets/images/gallery_alpine_arch_1797834233586.jpg",
+      "notes": "Architectural reference study for calm workspace lighting.",
+      "created_at": "2026-12-17T06:30:23.566Z"
+    },
+    {
+      "id": "file_65938ddb8286477d",
+      "user_id": "usr_920649cb2e852239",
+      "name": "ceramic-studio-desk.jpg",
+      "category": "image",
+      "mime_type": "image/jpeg",
+      "size_bytes": 241880,
+      "url": "/src/assets/images/gallery_ceramic_studio_1797834233985.jpg",
+      "notes": "Material and neutral surface study.",
+      "created_at": "2026-12-18T06:30:23.566Z"
+    },
+    {
+      "id": "file_f1678dc42fe26179",
+      "user_id": "usr_920649cb2e852239",
+      "name": "mygpt-api-contract.md",
+      "category": "document",
+      "mime_type": "text/markdown",
+      "size_bytes": 18420,
+      "notes": "Endpoint specifications for auth, chats, library, plugins, billing, and feedback.",
+      "created_at": "2026-12-19T06:30:23.566Z"
+    },
+    {
+      "id": "file_6c7b67b5b9140da5",
+      "user_id": "usr_c6288caa90cb48e4",
+      "name": "alpine-concrete-pavilion.jpg",
+      "category": "image",
+      "mime_type": "image/jpeg",
+      "size_bytes": 284120,
+      "url": "/src/assets/images/gallery_alpine_arch_1797834233586.jpg",
+      "notes": "Architectural reference study for calm workspace lighting.",
+      "created_at": "2026-12-17T06:44:21.854Z"
+    },
+    {
+      "id": "file_f257b4af5c953ff0",
+      "user_id": "usr_c6288caa90cb48e4",
+      "name": "ceramic-studio-desk.jpg",
+      "category": "image",
+      "mime_type": "image/jpeg",
+      "size_bytes": 241880,
+      "url": "/src/assets/images/gallery_ceramic_studio_1797834233985.jpg",
+      "notes": "Material and neutral surface study.",
+      "created_at": "2026-12-18T06:44:21.854Z"
+    },
+    {
+      "id": "file_fce83212017fb0b3",
+      "user_id": "usr_c6288caa90cb48e4",
+      "name": "mygpt-api-contract.md",
+      "category": "document",
+      "mime_type": "text/markdown",
+      "size_bytes": 18420,
+      "notes": "Endpoint specifications for auth, chats, library, plugins, billing, and feedback.",
+      "created_at": "2026-12-19T06:44:21.854Z"
+    },
+    {
+      "id": "file_fc534a5f6141a6e2",
+      "user_id": "usr_a18f0482c5e58ef4",
+      "name": "alpine-concrete-pavilion.jpg",
+      "category": "image",
+      "mime_type": "image/jpeg",
+      "size_bytes": 284120,
+      "url": "/src/assets/images/gallery_alpine_arch_1797834233586.jpg",
+      "notes": "Architectural reference study for calm workspace lighting.",
+      "created_at": "2026-12-17T07:05:15.226Z"
+    },
+    {
+      "id": "file_32307378ce9aee11",
+      "user_id": "usr_a18f0482c5e58ef4",
+      "name": "ceramic-studio-desk.jpg",
+      "category": "image",
+      "mime_type": "image/jpeg",
+      "size_bytes": 241880,
+      "url": "/src/assets/images/gallery_ceramic_studio_1797834233985.jpg",
+      "notes": "Material and neutral surface study.",
+      "created_at": "2026-12-18T07:05:15.226Z"
+    },
+    {
+      "id": "file_d2d8176246e1437f",
+      "user_id": "usr_a18f0482c5e58ef4",
+      "name": "mygpt-api-contract.md",
+      "category": "document",
+      "mime_type": "text/markdown",
+      "size_bytes": 18420,
+      "notes": "Endpoint specifications for auth, chats, library, plugins, billing, and feedback.",
+      "created_at": "2026-12-19T07:05:15.226Z"
+    },
+    {
+      "id": "file_f5f3e0d09b2be37c",
+      "user_id": "usr_13c2e3d8d72c649c",
+      "name": "alpine-concrete-pavilion.jpg",
+      "category": "image",
+      "mime_type": "image/jpeg",
+      "size_bytes": 284120,
+      "url": "/src/assets/images/gallery_alpine_arch_1797834233586.jpg",
+      "notes": "Architectural reference study for calm workspace lighting.",
+      "created_at": "2026-12-17T07:48:15.745Z"
+    },
+    {
+      "id": "file_55aa9b7ac21488a4",
+      "user_id": "usr_13c2e3d8d72c649c",
+      "name": "ceramic-studio-desk.jpg",
+      "category": "image",
+      "mime_type": "image/jpeg",
+      "size_bytes": 241880,
+      "url": "/src/assets/images/gallery_ceramic_studio_1797834233985.jpg",
+      "notes": "Material and neutral surface study.",
+      "created_at": "2026-12-18T07:48:15.745Z"
+    },
+    {
+      "id": "file_cc74f730db6ab074",
+      "user_id": "usr_13c2e3d8d72c649c",
+      "name": "mygpt-api-contract.md",
+      "category": "document",
+      "mime_type": "text/markdown",
+      "size_bytes": 535,
+      "url": "/media/1797839295746_f10b9afffad5.md",
+      "storage_name": "1797839295746_f10b9afffad5.md",
+      "notes": "Endpoint specifications for auth, chats, library, plugins, billing, and feedback.",
+      "editable": true,
+      "created_at": "2026-12-19T07:48:15.745Z",
+      "updated_at": "2026-12-19T07:48:15.745Z"
+    }
+  ],
+  "user_plugins": [
+    {
+      "user_id": "usr_920649cb2e852239",
+      "plugin_id": "web-search",
+      "installed_at": "2026-12-18T06:30:23.566Z"
+    },
+    {
+      "user_id": "usr_920649cb2e852239",
+      "plugin_id": "code-analyst",
+      "installed_at": "2026-12-19T06:30:23.566Z"
+    },
+    {
+      "user_id": "usr_c6288caa90cb48e4",
+      "plugin_id": "web-search",
+      "installed_at": "2026-12-18T06:44:21.854Z"
+    },
+    {
+      "user_id": "usr_c6288caa90cb48e4",
+      "plugin_id": "code-analyst",
+      "installed_at": "2026-12-19T06:44:21.854Z"
+    },
+    {
+      "user_id": "usr_a18f0482c5e58ef4",
+      "plugin_id": "web-search",
+      "installed_at": "2026-12-18T07:05:15.226Z"
+    },
+    {
+      "user_id": "usr_a18f0482c5e58ef4",
+      "plugin_id": "code-analyst",
+      "installed_at": "2026-12-19T07:05:15.226Z"
+    }
+  ],
+  "payment_orders": [],
+  "feedback": [
+    {
+      "id": "fb_660fc6b51ee19b96",
+      "user_id": "usr_a18f0482c5e58ef4",
+      "name": "Keshav Manchikanti",
+      "email": "keshavmanchikanti@gmail.com",
+      "category": "general",
+      "rating": 5,
+      "subject": "hill MyGPT",
+      "message": "website is to good",
+      "created_at": "2026-12-21T07:14:48.182Z"
+    }
+  ],
+  "library": [],
+  "payments": []
+}

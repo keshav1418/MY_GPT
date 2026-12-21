@@ -1,0 +1,6 @@
+{
+  "name": "MyGPT",
+  "description": "End-to-end MyGPT AI workspace with multi-provider free LLM routing, projects, library, gallery, plugins, plans, and feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
